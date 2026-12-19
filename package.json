@@ -1,6 +1,7 @@
 {
   "name": "@dont-touch/snap-thumbnail",
   "version": "0.0.1",
+  "homepage": "https://github.com/sunleehuor/snap-thumbnail/#README.md",
   "description": "Off-main-thread video thumbnail capture using Web Worker, OffscreenCanvas, and transferable VideoFrame/ImageBitmap with React and Vue 3 adapters.",
   "keywords": [
     "video",
@@ -12,6 +13,10 @@
     "vue",
     "typescript"
   ],
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/sunleehuor/snap-thumbnail"
+  },
   "license": "MIT",
   "type": "module",
   "sideEffects": false,
@@ -38,6 +43,7 @@
   ],
   "scripts": {
     "build": "vite build && tsc -p tsconfig.build.json",
+    "prepublishOnly": "npm run build",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
     "test": "vitest run",
